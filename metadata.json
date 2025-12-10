@@ -1,0 +1,5 @@
+{
+  "name": "Madhan Mac Bike Service",
+  "description": "A modern, dark-themed bike service management app. Features customer onboarding, spare parts selection with real-time cost calculation, and AI-powered invoice generation with WhatsApp integration.",
+  "requestFramePermissions": []
+}
